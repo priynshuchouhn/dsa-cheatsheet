@@ -29,10 +29,10 @@
 
       <details class="menu"><summary>All 25 topics</summary><ol><li><a href="#t1"><span>1</span>Arrays &amp; Strings</a></li><li><a href="#t2"><span>2</span>HashMap &amp; HashSet</a></li><li><a href="#t3"><span>3</span>Two Pointers</a></li><li><a href="#t4"><span>4</span>Sliding Window</a></li><li><a href="#t5"><span>5</span>Prefix Sum</a></li><li><a href="#t6"><span>6</span>Binary Search</a></li><li><a href="#t7"><span>7</span>Linked List</a></li><li><a href="#t8"><span>8</span>Fast &amp; Slow Pointers</a></li><li><a href="#t9"><span>9</span>Stack &amp; Monotonic Stack</a></li><li><a href="#t10"><span>10</span>Queue &amp; Deque</a></li><li><a href="#t11"><span>11</span>Heap &amp; Priority Queue</a></li><li><a href="#t12"><span>12</span>Intervals</a></li><li><a href="#t13"><span>13</span>Trees &amp; BST</a></li><li><a href="#t14"><span>14</span>BFS &amp; DFS</a></li><li><a href="#t15"><span>15</span>Graphs</a></li><li><a href="#t16"><span>16</span>Topological Sort</a></li><li><a href="#t17"><span>17</span>Union Find (DSU)</a></li><li><a href="#t18"><span>18</span>Backtracking</a></li><li><a href="#t19"><span>19</span>Recursion</a></li><li><a href="#t20"><span>20</span>Greedy</a></li><li><a href="#t21"><span>21</span>Dynamic Programming</a></li><li><a href="#t22"><span>22</span>Trie</a></li><li><a href="#t23"><span>23</span>Bit Manipulation</a></li><li><a href="#t24"><span>24</span>Sorting</a></li><li><a href="#t25"><span>25</span>Matrix &amp; Grid</a></li></ol></details>
 
-      <section class="lookup" aria-labelledby="which">
+      <section class="lookup wide" aria-labelledby="which">
         <h2 id="which">Which pattern is it?</h2>
-        <p>A clue suggests a pattern, but does not prove it. Read “Avoid when” before you code.</p>
-        <table><thead><tr><th scope="col">The problem says</th><th scope="col">Try first</th></tr></thead><tbody><tr><td>Duplicate, count, group, “have I seen this?”</td><td><a href="#t2">HashMap / HashSet</a></td></tr><tr><td>Pair or triplet in a sorted array</td><td><a href="#t3">Two Pointers</a></td></tr><tr><td>Longest or shortest contiguous part</td><td><a href="#t4">Sliding Window</a></td></tr><tr><td>Subarray sum equals K, negatives allowed</td><td><a href="#t5">Prefix Sum + HashMap</a></td></tr><tr><td>Sorted input, or “smallest value that works”</td><td><a href="#t6">Binary Search</a></td></tr><tr><td>Cycle or middle of a linked list</td><td><a href="#t8">Fast &amp; Slow Pointers</a></td></tr><tr><td>Next greater or smaller element</td><td><a href="#t9">Monotonic Stack</a></td></tr><tr><td>Maximum or minimum of every window</td><td><a href="#t10">Monotonic Deque</a></td></tr><tr><td>Top K, Kth largest, merge K lists</td><td><a href="#t11">Heap</a></td></tr><tr><td>Overlapping ranges or meetings</td><td><a href="#t12">Intervals</a></td></tr><tr><td>Fewest steps, every move costs the same</td><td><a href="#t14">BFS</a></td></tr><tr><td>Cheapest path, no negative weights</td><td><a href="#t15">Dijkstra</a></td></tr><tr><td>Prerequisites, “must come before”</td><td><a href="#t16">Topological Sort</a></td></tr><tr><td>Are they connected, as edges are added?</td><td><a href="#t17">Union Find</a></td></tr><tr><td>List every combination or arrangement</td><td><a href="#t18">Backtracking</a></td></tr><tr><td>Number of ways, or best value over choices</td><td><a href="#t21">Dynamic Programming</a></td></tr><tr><td>Many prefix searches over words</td><td><a href="#t22">Trie</a></td></tr><tr><td>Everything appears twice except one</td><td><a href="#t23">XOR</a></td></tr></tbody></table>
+        <p>First find your input. Then read its list from the top and stop at the first line that matches. Confirm it with that topic’s checks before you code.</p>
+        <div class="flow"><section><h3>Array or string, contiguous part</h3><ol><li><span>The sum is exactly K, or there are many range sums</span><a href="#t5">Prefix Sum</a></li><li><span>Maximum or minimum of every window of size K</span><a href="#t10">Queue &amp; Deque</a></li><li><span>Longest, shortest or size K, and the condition moves one way</span><a href="#t4">Sliding Window</a></li><li><span>Largest sum, any length</span><a href="#t1">Arrays &amp; Strings</a></li></ol></section><section><h3>Array or string, not contiguous</h3><ol><li><span>Matching brackets, or next greater or smaller</span><a href="#t9">Stack &amp; Monotonic Stack</a></li><li><span>A prefix, searched across many words</span><a href="#t22">Trie</a></li><li><span>Items have a start and an end</span><a href="#t12">Intervals</a></li><li><span>Top K, or Kth largest</span><a href="#t11">Heap &amp; Priority Queue</a></li><li><span>Find one position in sorted data, or the smallest value that works</span><a href="#t6">Binary Search</a></li><li><span>Pair or triplet when sorted (or you can sort and don’t need indexes), palindrome, remove duplicates in place</span><a href="#t3">Two Pointers</a></li><li><span>Every number appears twice except one, in O(1) space</span><a href="#t23">Bit Manipulation</a></li><li><span>Seen before, count, group, or a pair when you need original indexes</span><a href="#t2">HashMap &amp; HashSet</a></li><li><span>Best or number of subsequences</span><a href="#t21">Dynamic Programming</a></li></ol></section><section><h3>Linked list</h3><ol><li><span>Cycle or middle</span><a href="#t8">Fast &amp; Slow Pointers</a></li><li><span>Reverse, merge, reorder or delete</span><a href="#t7">Linked List</a></li></ol></section><section><h3>Tree</h3><ol><li><span>Level by level, or nearest node</span><a href="#t14">BFS &amp; DFS</a></li><li><span>Height, path, ancestor or BST order</span><a href="#t13">Trees &amp; BST</a></li></ol></section><section><h3>Graph or grid</h3><ol><li><span>Something must come before something else</span><a href="#t16">Topological Sort</a></li><li><span>Are they connected, as edges are added?</span><a href="#t17">Union Find (DSU)</a></li><li><span>Cheapest route, with different costs</span><a href="#t15">Graphs</a></li><li><span>Fewest moves, each with the same cost</span><a href="#t14">BFS &amp; DFS</a></li><li><span>Count or fill regions in a grid</span><a href="#t25">Matrix &amp; Grid</a></li></ol></section><section><h3>A series of choices</h3><ol><li><span>List every result</span><a href="#t18">Backtracking</a></li><li><span>One local choice you can prove is safe</span><a href="#t20">Greedy</a></li><li><span>Best value or number of ways, and subproblems repeat</span><a href="#t21">Dynamic Programming</a></li><li><span>Smaller copies of the problem that never repeat</span><a href="#t19">Recursion</a></li></ol></section></div>
       </section>
 
       <section class="lookup" aria-labelledby="limits">
@@ -44,11 +44,18 @@
       <section class="topic" id="t1" aria-labelledby="h1">
         <h2 id="h1"><span>1</span>Arrays &amp; Strings</h2>
         <p class="spot">Move every zero to the end <mark>in place</mark>, using <mark>O(1) extra space</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Is the input an array or string that you read by index?</span><span class="no"><b>If not</b> Linked nodes: <a href="#t7">Linked List</a></span></li>
+          <li><span class="q">Can you solve it by remembering only a few values, such as a running sum, the best so far or a write index?</span><span class="no"><b>If not</b> You keep searching for earlier values: <a href="#t2">HashMap &amp; HashSet</a></span></li>
+          <li><span class="q">Are one or two passes enough?</span><span class="no"><b>If not</b> You compare pairs: <a href="#t3">Two Pointers</a>. You compare contiguous parts: <a href="#t4">Sliding Window</a></span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Arrays &amp; Strings</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Scan once and carry only the information the next step needs.</dd>
-            <dt>Clues</dt><dd>In place, O(1) space, rotate, remove, rearrange</dd>
-            <dt>Avoid when</dt><dd>You keep searching for earlier values. Use hashing.</dd>
+            <dt>Common questions</dt><dd>In place, O(1) space, rotate, remove, rearrange</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Arrays &amp; Strings"><code><i>// Keep the elements you want, in place</i>
 <b>int</b> removeZeros(<b>int</b>[] a) {
@@ -71,11 +78,18 @@
       <section class="topic" id="t2" aria-labelledby="h2">
         <h2 id="h2"><span>2</span>HashMap &amp; HashSet</h2>
         <p class="spot">Find whether any value <mark>appears twice</mark> in an <mark>unsorted</mark> array.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Are you looking something up: seen before, how many, or which group?</span><span class="no"><b>If not</b> You need the next greater or smaller value: <a href="#t9">Stack &amp; Monotonic Stack</a></span></li>
+          <li><span class="q">Is an exact match enough?</span><span class="no"><b>If not</b> You need the closest or next larger value: sort it, then <a href="#t6">Binary Search</a></span></li>
+          <li><span class="q">Can you use O(n) extra space?</span><span class="no"><b>If not</b> Sorted, or can be sorted: <a href="#t3">Two Pointers</a></span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>HashMap &amp; HashSet</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Remember what you have seen, so a repeated search becomes an O(1) average lookup.</dd>
-            <dt>Clues</dt><dd>Duplicate, frequency, group, pair, or a nested loop that only searches</dd>
-            <dt>Avoid when</dt><dd>You need sorted order or O(1) space.</dd>
+            <dt>Common questions</dt><dd>Duplicates, frequency, anagrams, pair in an unsorted array</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for HashMap &amp; HashSet"><code><i>// Look up the partner, then store yourself</i>
 <b>int</b>[] twoSum(<b>int</b>[] a, <b>int</b> target) {
@@ -103,11 +117,19 @@
       <section class="topic" id="t3" aria-labelledby="h3">
         <h2 id="h3"><span>3</span>Two Pointers</h2>
         <p class="spot">In a <mark>sorted</mark> array, find a <mark>pair</mark> that adds up to the target.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Is it an array or string?</span><span class="no"><b>If not</b> Linked list: <a href="#t8">Fast &amp; Slow Pointers</a></span></li>
+          <li><span class="q">Is it sorted, or can you sort it? Skip this check if you compare both ends (palindrome, container) or remove items in place.</span><span class="no"><b>If not</b> Sorting would lose the indexes you need: <a href="#t2">HashMap &amp; HashSet</a></span></li>
+          <li><span class="q">Does it ask for a pair or triplet, a palindrome, removing duplicates, or merging two sorted arrays?</span><span class="no"><b>If not</b> Longest or shortest contiguous part: <a href="#t4">Sliding Window</a></span></li>
+          <li><span class="q">Can you say which pointer moves, and why the skipped values cannot help?</span><span class="no"><b>If not</b> You cannot rule anything out: <a href="#t2">HashMap &amp; HashSet</a>, or check all pairs</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Two Pointers</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Each comparison safely rules out one end, so you never go back to it.</dd>
-            <dt>Clues</dt><dd>Sorted array, pair or triplet, palindrome, compare both ends</dd>
-            <dt>Avoid when</dt><dd>You cannot prove which pointer should move.</dd>
+            <dt>Common questions</dt><dd>Pair or triplet with a sum, remove duplicates, palindrome, merge two sorted arrays, container</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Two Pointers"><code><i>// Pair with a given sum in a sorted array</i>
 <b>int</b>[] pairSum(<b>int</b>[] a, <b>int</b> target) {
@@ -133,11 +155,19 @@
       <section class="topic" id="t4" aria-labelledby="h4">
         <h2 id="h4"><span>4</span>Sliding Window</h2>
         <p class="spot">Find the <mark>longest substring</mark> with <mark>no repeated</mark> characters.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Is it an array or string?</span><span class="no"><b>If not</b> Tree or graph: <a href="#t14">BFS &amp; DFS</a></span></li>
+          <li><span class="q">Must the answer be contiguous: a subarray or substring?</span><span class="no"><b>If not</b> It can skip values: <a href="#t21">Dynamic Programming</a></span></li>
+          <li><span class="q">Does it ask for the longest, shortest, a count, or the best of size K?</span><span class="no"><b>If not</b> It asks for a pair: <a href="#t3">Two Pointers</a></span></li>
+          <li><span class="q">Is the size fixed? If not, does growing push the condition in only one direction?</span><span class="no"><b>If not</b> Sum equals K with negative values: <a href="#t5">Prefix Sum</a></span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Sliding Window</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Grow the window on the right. Shrink it from the left when the condition breaks.</dd>
-            <dt>Clues</dt><dd>Contiguous, plus longest, shortest or count, plus a condition</dd>
-            <dt>Avoid when</dt><dd>The condition is a sum and negatives are allowed. Use prefix sum.</dd>
+            <dt>Common questions</dt><dd>Longest substring, shortest subarray, best sum of size K, at most K different</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Sliding Window"><code><i>// Longest substring without repeats</i>
 <b>int</b> longestUnique(String s) {
@@ -167,11 +197,18 @@
       <section class="topic" id="t5" aria-labelledby="h5">
         <h2 id="h5"><span>5</span>Prefix Sum</h2>
         <p class="spot">Count the <mark>subarrays</mark> whose <mark>sum equals K</mark>. Values <mark>can be negative</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Is it about the sum or balance of contiguous parts?</span><span class="no"><b>If not</b> Maximum or minimum of each window: <a href="#t10">Queue &amp; Deque</a></span></li>
+          <li><span class="q">Is it an exact sum, divisible by K, equal counts, or many range queries?</span><span class="no"><b>If not</b> Longest or shortest, with positive values only: <a href="#t4">Sliding Window</a></span></li>
+          <li><span class="q">Do the values stay the same between queries?</span><span class="no"><b>If not</b> Values change: use a Fenwick or segment tree</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Prefix Sum</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>The sum from i to j is prefix(j) − prefix(i − 1).</dd>
-            <dt>Clues</dt><dd>Many range-sum queries, sum equals K, divisible by K, equal counts of two things</dd>
-            <dt>Avoid when</dt><dd>Values change between queries. Use a Fenwick or segment tree.</dd>
+            <dt>Common questions</dt><dd>Many range-sum queries, sum equals K, divisible by K, equal counts of two things</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Prefix Sum"><code><i>// Count subarrays with sum k (negatives allowed)</i>
 <b>int</b> subarraySum(<b>int</b>[] a, <b>int</b> k) {
@@ -198,11 +235,18 @@
       <section class="topic" id="t6" aria-labelledby="h6">
         <h2 id="h6"><span>6</span>Binary Search</h2>
         <p class="spot">Find the <mark>minimum</mark> speed that <mark>still finishes</mark> within H hours.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Is the input sorted, or is the answer a number inside a known range?</span><span class="no"><b>If not</b> Unsorted exact lookup: <a href="#t2">HashMap &amp; HashSet</a></span></li>
+          <li><span class="q">Can you quickly check whether one guess works?</span><span class="no"><b>If not</b> You must build the answer step by step: <a href="#t21">Dynamic Programming</a></span></li>
+          <li><span class="q">If one guess works, do all larger ones work too? (Or all smaller ones.)</span><span class="no"><b>If not</b> The result flips more than once, so you cannot discard half</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Binary Search</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>If the answers go no, no, yes, yes, you can discard half of them each time.</dd>
-            <dt>Clues</dt><dd>Sorted input, first or last position, minimise the maximum, smallest value that works</dd>
-            <dt>Avoid when</dt><dd>A value can work while a larger one fails. The check must flip only once.</dd>
+            <dt>Common questions</dt><dd>Sorted input, first or last position, minimise the maximum, smallest value that works</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Binary Search"><code><i>// Smallest value that works: no no no YES yes yes</i>
 <i>// hi must be a value that is known to work</i>
@@ -227,11 +271,18 @@
       <section class="topic" id="t7" aria-labelledby="h7">
         <h2 id="h7"><span>7</span>Linked List</h2>
         <p class="spot"><mark>Reverse</mark> the <mark>nodes</mark> without creating a new list.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Is the input a linked list?</span><span class="no"><b>If not</b> Array or string: <a href="#t1">Arrays &amp; Strings</a></span></li>
+          <li><span class="q">Must you change links: reverse, merge, reorder or delete?</span><span class="no"><b>If not</b> Find a cycle or the middle: <a href="#t8">Fast &amp; Slow Pointers</a></span></li>
+          <li><span class="q">Must you use O(1) extra space?</span><span class="no"><b>If not</b> Copying the values to an array is simpler</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Linked List</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Save the next node before you change a link.</dd>
-            <dt>Clues</dt><dd>Reverse, merge, reorder or delete nodes by changing links</dd>
-            <dt>Avoid when</dt><dd>You need access by index. Copying to an array is often simpler.</dd>
+            <dt>Common questions</dt><dd>Reverse, merge, reorder or delete nodes by changing links</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Linked List"><code><i>// Reverse a list: save, flip, move</i>
 ListNode reverse(ListNode head) {
@@ -258,11 +309,18 @@ ListNode reverse(ListNode head) {
       <section class="topic" id="t8" aria-labelledby="h8">
         <h2 id="h8"><span>8</span>Fast &amp; Slow Pointers</h2>
         <p class="spot">Check whether a linked list has a <mark>cycle</mark>, using <mark>O(1) space</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Does each position lead to exactly one next position: a linked list, or values used as indexes?</span><span class="no"><b>If not</b> Several next positions: <a href="#t14">BFS &amp; DFS</a></span></li>
+          <li><span class="q">Does it ask for a cycle, where it starts, or the middle?</span><span class="no"><b>If not</b> Reverse, merge or delete nodes: <a href="#t7">Linked List</a></span></li>
+          <li><span class="q">Must you use O(1) extra space?</span><span class="no"><b>If not</b> A HashSet of visited nodes is easier: <a href="#t2">HashMap &amp; HashSet</a></span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Fast &amp; Slow Pointers</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Move one pointer twice as fast. Inside a cycle, they must meet.</dd>
-            <dt>Clues</dt><dd>Cycle, middle node, or repeatedly jumping to a next value</dd>
-            <dt>Avoid when</dt><dd>Extra space is fine. A HashSet of visited nodes is easier.</dd>
+            <dt>Common questions</dt><dd>Cycle, middle node, or repeatedly jumping to a next value</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Fast &amp; Slow Pointers"><code><i>// Node where the cycle starts, or null</i>
 ListNode cycleStart(ListNode head) {
@@ -294,11 +352,18 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t9" aria-labelledby="h9">
         <h2 id="h9"><span>9</span>Stack &amp; Monotonic Stack</h2>
         <p class="spot">For each day, find the <mark>next</mark> day that is <mark>warmer</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Does each item wait for a later one, such as a closing bracket or a greater value?</span><span class="no"><b>If not</b> Nothing waits, so one scan is enough: <a href="#t1">Arrays &amp; Strings</a></span></li>
+          <li><span class="q">Is the most recent waiting item always resolved first?</span><span class="no"><b>If not</b> The oldest goes first: <a href="#t10">Queue &amp; Deque</a></span></li>
+          <li><span class="q">Do waiting items stay valid until they are resolved?</span><span class="no"><b>If not</b> They expire when a window moves: <a href="#t10">Queue &amp; Deque</a></span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Stack &amp; Monotonic Stack</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Keep unresolved items on the stack. A new value resolves the ones it beats.</dd>
-            <dt>Clues</dt><dd>Next or previous greater or smaller, matching brackets, undo the latest</dd>
-            <dt>Avoid when</dt><dd>Old items also expire from the front. Use a deque.</dd>
+            <dt>Common questions</dt><dd>Next or previous greater or smaller, matching brackets, undo the latest</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Stack &amp; Monotonic Stack"><code><i>// Next greater element for every index, or -1</i>
 <b>int</b>[] nextGreater(<b>int</b>[] a) {
@@ -326,11 +391,18 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t10" aria-labelledby="h10">
         <h2 id="h10"><span>10</span>Queue &amp; Deque</h2>
         <p class="spot">Print the <mark>maximum</mark> of <mark>every window</mark> of size K.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Do items leave in arrival order, or when they get too old?</span><span class="no"><b>If not</b> The latest leaves first: <a href="#t9">Stack &amp; Monotonic Stack</a></span></li>
+          <li><span class="q">Do you need the maximum or minimum of a moving window?</span><span class="no"><b>If not</b> You only need arrival order: use a plain queue, as in <a href="#t14">BFS &amp; DFS</a></span></li>
+          <li><span class="q">Does a newer, better item make older, worse ones useless?</span><span class="no"><b>If not</b> Every item still matters: <a href="#t11">Heap &amp; Priority Queue</a></span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Queue &amp; Deque</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Drop expired items from the front and useless items from the back.</dd>
-            <dt>Clues</dt><dd>Maximum or minimum of a moving window, process in arrival order</dd>
-            <dt>Avoid when</dt><dd>You need the best of all items and nothing expires. Use a heap.</dd>
+            <dt>Common questions</dt><dd>Maximum or minimum of a moving window, process in arrival order</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Queue &amp; Deque"><code><i>// Maximum of every window of size k</i>
 <b>int</b>[] windowMax(<b>int</b>[] a, <b>int</b> k) {
@@ -357,11 +429,18 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t11" aria-labelledby="h11">
         <h2 id="h11"><span>11</span>Heap &amp; Priority Queue</h2>
         <p class="spot">Return the <mark>K most frequent</mark> words.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Do you need only the smallest or largest item, or the top K?</span><span class="no"><b>If not</b> You need items in full order: <a href="#t24">Sorting</a></span></li>
+          <li><span class="q">Do you need it again and again as items are added or removed, or is K small?</span><span class="no"><b>If not</b> You need it once: scan, or use <a href="#t24">Sorting</a></span></li>
+          <li><span class="q">Do you take items only from the top?</span><span class="no"><b>If not</b> You need to search or remove any item: use a TreeMap</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Heap &amp; Priority Queue</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Read the smallest or largest item instantly while items keep changing.</dd>
-            <dt>Clues</dt><dd>Top K, Kth largest, merge K lists, running median, always take the best next</dd>
-            <dt>Avoid when</dt><dd>You need everything in order once. Just sort.</dd>
+            <dt>Common questions</dt><dd>Top K, Kth largest, merge K lists, running median, always take the best next</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Heap &amp; Priority Queue"><code><i>// Kth largest: a min-heap that holds only k items</i>
 <b>int</b> kthLargest(<b>int</b>[] a, <b>int</b> k) {
@@ -385,11 +464,18 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t12" aria-labelledby="h12">
         <h2 id="h12"><span>12</span>Intervals</h2>
         <p class="spot">Given meeting <mark>start and end</mark> times, combine those that <mark>overlap</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Does each item have a start and an end?</span><span class="no"><b>If not</b> Single values: <a href="#t24">Sorting</a></span></li>
+          <li><span class="q">Does the answer depend on overlap: merge, insert, or remove the fewest?</span><span class="no"><b>If not</b> You only compare lengths or starts: <a href="#t24">Sorting</a></span></li>
+          <li><span class="q">After sorting, is it enough to compare with the last interval kept?</span><span class="no"><b>If not</b> You need how many are open at once: <a href="#t11">Heap &amp; Priority Queue</a></span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Intervals</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Sort first. Then each interval only needs comparing with the last one kept.</dd>
-            <dt>Clues</dt><dd>Start and end pairs, overlap, merge, meeting rooms</dd>
-            <dt>Avoid when</dt><dd>You need how many overlap at once. Use a heap or a sweep line.</dd>
+            <dt>Common questions</dt><dd>Start and end pairs, overlap, merge, meeting rooms</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Intervals"><code><i>// Merge overlapping intervals</i>
 <b>int</b>[][] merge(<b>int</b>[][] intervals) {
@@ -415,11 +501,18 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t13" aria-labelledby="h13">
         <h2 id="h13"><span>13</span>Trees &amp; BST</h2>
         <p class="spot">Find the <mark>longest path</mark> between any <mark>two nodes</mark> of a <mark>binary tree</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Is it a tree: one parent per node and no cycles?</span><span class="no"><b>If not</b> It can have cycles: <a href="#t15">Graphs</a></span></li>
+          <li><span class="q">Can a node's answer be built from its children or passed down from its parent?</span><span class="no"><b>If not</b> Level by level, or nearest node: <a href="#t14">BFS &amp; DFS</a></span></li>
+          <li><span class="q">Is it a BST? Then go left or right, or use sorted inorder.</span><span class="no"><b>If not</b> A normal binary tree: visit both children</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Trees &amp; BST</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Ask each child for one answer, then combine the two.</dd>
-            <dt>Clues</dt><dd>Height, path, ancestor, subtree. In a BST, inorder gives sorted order</dd>
-            <dt>Avoid when</dt><dd>You need the answer level by level. Use BFS.</dd>
+            <dt>Common questions</dt><dd>Height, path, ancestor, subtree. In a BST, inorder gives sorted order</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Trees &amp; BST"><code><i>// Longest path, in edges, between any two nodes</i>
 <b>int</b> best = 0;
@@ -443,11 +536,18 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t14" aria-labelledby="h14">
         <h2 id="h14"><span>14</span>BFS &amp; DFS</h2>
         <p class="spot">Find the <mark>fewest moves</mark> to open the lock. <mark>Each move</mark> costs the same.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Can you describe it as places and moves between them?</span><span class="no"><b>If not</b> No moves between states: go back to the array checks, <a href="#t1">Arrays &amp; Strings</a></span></li>
+          <li><span class="q">Does every move cost the same?</span><span class="no"><b>If not</b> Moves have different costs: <a href="#t15">Graphs</a></span></li>
+          <li><span class="q">Fewest moves, or level by level? Use BFS.</span><span class="no"><b>If not</b> You only need to reach or explore everything: use DFS</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>BFS &amp; DFS</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>BFS explores by distance. DFS goes deep to explore everything reachable.</dd>
-            <dt>Clues</dt><dd>BFS: fewest steps, level by level. DFS: reachable, connected, all paths</dd>
-            <dt>Avoid when</dt><dd>Moves have different costs. Use Dijkstra.</dd>
+            <dt>Common questions</dt><dd>BFS: fewest steps, level by level. DFS: reachable, connected, all paths</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for BFS &amp; DFS"><code><i>// Fewest edges from start to end, or -1</i>
 <b>int</b> fewestSteps(List&lt;List&lt;Integer&gt;&gt; graph, <b>int</b> start, <b>int</b> end) {
@@ -481,11 +581,19 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t15" aria-labelledby="h15">
         <h2 id="h15"><span>15</span>Graphs</h2>
         <p class="spot">Find the <mark>cheapest</mark> route between two cities. Each road has a <mark>cost</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Can you name the nodes and the edges?</span><span class="no"><b>If not</b> Items are not linked to each other: <a href="#t2">HashMap &amp; HashSet</a></span></li>
+          <li><span class="q">Is it about a path or a cost?</span><span class="no"><b>If not</b> Order: <a href="#t16">Topological Sort</a>. Connected groups: <a href="#t17">Union Find (DSU)</a></span></li>
+          <li><span class="q">Do the edges have different weights?</span><span class="no"><b>If not</b> All moves cost the same: <a href="#t14">BFS &amp; DFS</a></span></li>
+          <li><span class="q">Are all weights zero or more? Use Dijkstra.</span><span class="no"><b>If not</b> Negative weights: use Bellman–Ford</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Graphs</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Decide what a node is and what an edge is. Then choose the algorithm.</dd>
-            <dt>Clues</dt><dd>Cities and roads, dependencies, networks, states with moves between them</dd>
-            <dt>Avoid when</dt><dd>Dijkstra fails with negative weights. Use Bellman–Ford.</dd>
+            <dt>Common questions</dt><dd>Cities and roads, dependencies, networks, states with moves between them</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Graphs"><code><i>// Dijkstra: graph.get(u) holds {v, weight}</i>
 <b>int</b>[] cheapest(List&lt;List&lt;<b>int</b>[]&gt;&gt; graph, <b>int</b> start) {
@@ -521,11 +629,18 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t16" aria-labelledby="h16">
         <h2 id="h16"><span>16</span>Topological Sort</h2>
         <p class="spot">Order the courses so that each <mark>prerequisite</mark> comes <mark>before</mark> its course.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Do the edges have a direction, as in A before B?</span><span class="no"><b>If not</b> No direction: <a href="#t17">Union Find (DSU)</a></span></li>
+          <li><span class="q">Does it ask for a valid order, whether one exists, or for a cycle?</span><span class="no"><b>If not</b> Cheapest or shortest route: <a href="#t15">Graphs</a></span></li>
+          <li><span class="q">Can you start from a node with nothing before it?</span><span class="no"><b>If not</b> Every node is waiting: there is a cycle, so no order exists</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Topological Sort</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Take any node that has nothing left to wait for, then free its neighbours.</dd>
-            <dt>Clues</dt><dd>Prerequisites, build order, must come before, cycle in a directed graph</dd>
-            <dt>Avoid when</dt><dd>The graph is undirected or has a cycle. No valid order exists.</dd>
+            <dt>Common questions</dt><dd>Prerequisites, build order, must come before, cycle in a directed graph</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Topological Sort"><code><i>// Kahn&#x27;s algorithm: an empty result means a cycle</i>
 List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
@@ -560,11 +675,19 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t17" aria-labelledby="h17">
         <h2 id="h17"><span>17</span>Union Find (DSU)</h2>
         <p class="spot">Cables are <mark>added one by one</mark>. Are these two computers <mark>connected</mark>?</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Do the edges have no direction?</span><span class="no"><b>If not</b> Direction matters: <a href="#t16">Topological Sort</a></span></li>
+          <li><span class="q">Does it ask only whether items are connected, or how many groups there are?</span><span class="no"><b>If not</b> You need the path itself: <a href="#t14">BFS &amp; DFS</a></span></li>
+          <li><span class="q">Are edges added over time, or must you find an extra edge?</span><span class="no"><b>If not</b> All edges are known from the start: DFS is simpler, <a href="#t14">BFS &amp; DFS</a></span></li>
+          <li><span class="q">Are edges never removed?</span><span class="no"><b>If not</b> If all removals are known, process them in reverse</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Union Find (DSU)</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Every group has one leader. Two items are connected if they share it.</dd>
-            <dt>Clues</dt><dd>Connected groups, edges added over time, redundant edge, merge accounts</dd>
-            <dt>Avoid when</dt><dd>Edges are removed, or you need the actual path.</dd>
+            <dt>Common questions</dt><dd>Connected groups, edges added over time, redundant edge, merge accounts</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Union Find (DSU)"><code><b>static</b> <b>class</b> DSU {
     <b>int</b>[] parent, size;
@@ -600,11 +723,18 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t18" aria-labelledby="h18">
         <h2 id="h18"><span>18</span>Backtracking</h2>
         <p class="spot">Return <mark>all possible</mark> combinations that add up to the target. <mark>n ≤ 20</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Must you return every valid result, or build one valid arrangement?</span><span class="no"><b>If not</b> Only a count or the best value: <a href="#t21">Dynamic Programming</a></span></li>
+          <li><span class="q">Can you build it one choice at a time, and undo a choice?</span><span class="no"><b>If not</b> The choices are not steps: rethink what one choice is</span></li>
+          <li><span class="q">Is n small, about 20 or less?</span><span class="no"><b>If not</b> Too many results to list: <a href="#t21">Dynamic Programming</a> or <a href="#t20">Greedy</a></span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Backtracking</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Choose, explore, undo. Stop early when a path cannot work.</dd>
-            <dt>Clues</dt><dd>All combinations, all permutations, every valid board, small n</dd>
-            <dt>Avoid when</dt><dd>Only the count or the best value is needed. Try DP.</dd>
+            <dt>Common questions</dt><dd>All combinations, all permutations, every valid board, small n</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Backtracking"><code><i>// All subsets: choose, explore, undo</i>
 <b>void</b> subsets(<b>int</b>[] a, <b>int</b> start, List&lt;Integer&gt; path,
@@ -629,11 +759,19 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t19" aria-labelledby="h19">
         <h2 id="h19"><span>19</span>Recursion</h2>
         <p class="spot">Decode 3[a2[c]], where a block can <mark>contain another block</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Is the problem made of smaller copies of itself?</span><span class="no"><b>If not</b> A simple repeat: use a loop, <a href="#t1">Arrays &amp; Strings</a></span></li>
+          <li><span class="q">Is there a smallest case with an obvious answer?</span><span class="no"><b>If not</b> Find the base case first, or it never stops</span></li>
+          <li><span class="q">Are the smaller problems all different?</span><span class="no"><b>If not</b> The same ones repeat: <a href="#t21">Dynamic Programming</a></span></li>
+          <li><span class="q">Will the depth stay below a few thousand calls?</span><span class="no"><b>If not</b> Too deep: use a loop or your own stack, <a href="#t9">Stack &amp; Monotonic Stack</a></span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Recursion</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Trust the function to solve a smaller input, then use its result.</dd>
-            <dt>Clues</dt><dd>Nested structure, defined by itself, divide into halves</dd>
-            <dt>Avoid when</dt><dd>The depth can reach about 10,000 calls. Use a loop or your own stack.</dd>
+            <dt>Common questions</dt><dd>Nested structure, defined by itself, divide into halves</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Recursion"><code><i>// x to the power n: base case, smaller input, combine</i>
 <b>double</b> power(<b>double</b> x, <b>long</b> n) {
@@ -655,11 +793,19 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t20" aria-labelledby="h20">
         <h2 id="h20"><span>20</span>Greedy</h2>
         <p class="spot"><mark>Can you reach</mark> the last index? Each value is your <mark>maximum jump</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Does it ask for a minimum, a maximum, or whether it is possible?</span><span class="no"><b>If not</b> List every result: <a href="#t18">Backtracking</a></span></li>
+          <li><span class="q">Is there an obvious best choice now, such as the earliest end or farthest reach?</span><span class="no"><b>If not</b> Every choice depends on later ones: <a href="#t21">Dynamic Programming</a></span></li>
+          <li><span class="q">Does that rule survive small examples you build to break it?</span><span class="no"><b>If not</b> One counterexample is enough: <a href="#t21">Dynamic Programming</a></span></li>
+          <li><span class="q">Can you explain why the choice never hurts later?</span><span class="no"><b>If not</b> You cannot prove it: <a href="#t21">Dynamic Programming</a> is safer</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Greedy</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Make the best local choice, but only when you can prove it stays safe.</dd>
-            <dt>Clues</dt><dd>Earliest end, farthest reach, minimum number of, sort then pick</dd>
-            <dt>Avoid when</dt><dd>A small counterexample breaks the rule. Use DP.</dd>
+            <dt>Common questions</dt><dd>Earliest end, farthest reach, minimum number of, sort then pick</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Greedy"><code><i>// Jump game: keep only the farthest reachable index</i>
 <b>boolean</b> canReachEnd(<b>int</b>[] a) {
@@ -683,11 +829,19 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t21" aria-labelledby="h21">
         <h2 id="h21"><span>21</span>Dynamic Programming</h2>
         <p class="spot">Find the <mark>fewest coins</mark> for an amount. Coins can be <mark>reused</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Does it ask for the number of ways, the best value, or whether it is possible?</span><span class="no"><b>If not</b> List every result: <a href="#t18">Backtracking</a></span></li>
+          <li><span class="q">Does each choice leave a smaller version of the same problem?</span><span class="no"><b>If not</b> No smaller version: look for another pattern</span></li>
+          <li><span class="q">Do the same smaller problems repeat?</span><span class="no"><b>If not</b> They are all different: <a href="#t19">Recursion</a></span></li>
+          <li><span class="q">Does a simple best choice fail on a small example?</span><span class="no"><b>If not</b> You can prove it always works: <a href="#t20">Greedy</a></span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Dynamic Programming</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Define the state, the choice and the base case. Solve each state once.</dd>
-            <dt>Clues</dt><dd>Number of ways, minimum or maximum cost, can it be done, choices that repeat subproblems</dd>
-            <dt>Avoid when</dt><dd>Subproblems never repeat. Plain recursion is enough.</dd>
+            <dt>Common questions</dt><dd>Number of ways, minimum or maximum cost, can it be done, choices that repeat subproblems</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Dynamic Programming"><code><i>// Fewest coins: dp[x] = best answer for amount x</i>
 <b>int</b> coinChange(<b>int</b>[] coins, <b>int</b> amount) {
@@ -716,11 +870,18 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t22" aria-labelledby="h22">
         <h2 id="h22"><span>22</span>Trie</h2>
         <p class="spot">For every search, list the words that <mark>start with</mark> the typed <mark>prefix</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Are there many words, or many searches?</span><span class="no"><b>If not</b> One short check: compare the strings directly</span></li>
+          <li><span class="q">Does it match by prefix, or letter by letter?</span><span class="no"><b>If not</b> Whole words only: <a href="#t2">HashMap &amp; HashSet</a></span></li>
+          <li><span class="q">Does it search the same set of words again and again?</span><span class="no"><b>If not</b> One search: call startsWith on each word</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Trie</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Words that share a prefix share the same path.</dd>
-            <dt>Clues</dt><dd>Prefix, autocomplete, dictionary, many words searched together</dd>
-            <dt>Avoid when</dt><dd>You only check whole words. A HashSet is simpler.</dd>
+            <dt>Common questions</dt><dd>Prefix, autocomplete, dictionary, many words searched together</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Trie"><code><i>// Lowercase a-z only</i>
 <b>static</b> <b>class</b> Trie {
@@ -758,11 +919,18 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t23" aria-labelledby="h23">
         <h2 id="h23"><span>23</span>Bit Manipulation</h2>
         <p class="spot">Every number <mark>appears twice</mark> <mark>except one</mark>. Use <mark>O(1) space</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Are the inputs integers, or a small set of on/off choices?</span><span class="no"><b>If not</b> Other data: <a href="#t2">HashMap &amp; HashSet</a></span></li>
+          <li><span class="q">Is it about pairs that cancel, powers of two, single bits or subsets?</span><span class="no"><b>If not</b> General counting: <a href="#t2">HashMap &amp; HashSet</a></span></li>
+          <li><span class="q">Must you use O(1) space, or is n about 20 or less for subsets?</span><span class="no"><b>If not</b> Extra space is fine: <a href="#t2">HashMap &amp; HashSet</a> is easier to read</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Bit Manipulation</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>Treat a number as a row of on/off switches.</dd>
-            <dt>Clues</dt><dd>Appears twice except one, power of two, subsets as a mask</dd>
-            <dt>Avoid when</dt><dd>Values appear an arbitrary number of times. Count with a HashMap.</dd>
+            <dt>Common questions</dt><dd>Appears twice except one, power of two, subsets as a mask</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Bit Manipulation"><code><i>// Pairs cancel out: x ^ x = 0 and x ^ 0 = x</i>
 <b>int</b> singleNumber(<b>int</b>[] a) {
@@ -786,11 +954,18 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t24" aria-labelledby="h24">
         <h2 id="h24"><span>24</span>Sorting</h2>
         <p class="spot"><mark>Arrange</mark> the numbers so that together they form the <mark>largest</mark> value.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Can you change the order without losing what is asked?</span><span class="no"><b>If not</b> You need original indexes: sort (value, index) pairs, or use <a href="#t2">HashMap &amp; HashSet</a></span></li>
+          <li><span class="q">Would neighbours in sorted order help: closest values, duplicates or a ranking?</span><span class="no"><b>If not</b> Order does not help: <a href="#t2">HashMap &amp; HashSet</a></span></li>
+          <li><span class="q">Is O(n log n) fast enough?</span><span class="no"><b>If not</b> You need O(n): <a href="#t2">HashMap &amp; HashSet</a>, or counting sort for a small range</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Sorting</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>The right order can turn a hard comparison into a simple scan.</dd>
-            <dt>Clues</dt><dd>Order does not matter in the input, closest values, custom ranking</dd>
-            <dt>Avoid when</dt><dd>You must return original indexes. Sort pairs of value and index.</dd>
+            <dt>Common questions</dt><dd>Closest values, duplicates, custom ranking, largest arrangement</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Sorting"><code><i>// Sort by score (high first), then by id (low first)</i>
 <b>void</b> sortByScore(<b>int</b>[][] rows) { <i>// {id, score}</i>
@@ -812,11 +987,19 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t25" aria-labelledby="h25">
         <h2 id="h25"><span>25</span>Matrix &amp; Grid</h2>
         <p class="spot">Count the groups of land cells joined <mark>up, down, left or right</mark>.</p>
+        <h3>Check in this order</h3>
+        <ol class="steps">
+          <li><span class="q">Is it a 2D grid where cells connect to their neighbours?</span><span class="no"><b>If not</b> Rows and columns are sorted: <a href="#t6">Binary Search</a></span></li>
+          <li><span class="q">Can you move in all directions?</span><span class="no"><b>If not</b> Only right and down, for the best or number of ways: <a href="#t21">Dynamic Programming</a></span></li>
+          <li><span class="q">Does every step cost the same?</span><span class="no"><b>If not</b> Steps have different costs: <a href="#t15">Graphs</a></span></li>
+          <li><span class="q">Fewest steps, or spreading from many cells? Use BFS.</span><span class="no"><b>If not</b> Count or fill regions: use DFS, or BFS if the grid is very large</span></li>
+          <li class="done"><span class="q">Yes to all of them: <strong>Matrix &amp; Grid</strong></span></li>
+        </ol>
+        <h3>How it works</h3>
         <div class="body">
           <dl>
             <dt>Core idea</dt><dd>A cell is a node, and its neighbours are the edges.</dd>
-            <dt>Clues</dt><dd>Islands, spread from many cells, shortest path in a grid, rotate, spiral</dd>
-            <dt>Avoid when</dt><dd>The grid is very large. Recursive DFS can overflow the stack, so use BFS.</dd>
+            <dt>Common questions</dt><dd>Islands, spread from many cells, shortest path in a grid, rotate, spiral</dd>
           </dl>
           <pre tabindex="0" aria-label="Java template for Matrix &amp; Grid"><code><i>// Count islands: sink each one you find</i>
 <b>int</b> countIslands(<b>char</b>[][] grid) {
