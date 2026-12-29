@@ -44,6 +44,7 @@
       <section class="topic" id="t1" aria-labelledby="h1">
         <h2 id="h1"><span>1</span>Arrays &amp; Strings</h2>
         <p class="spot">Move every zero to the end <mark>in place</mark>, using <mark>O(1) extra space</mark>.</p>
+        <div class="video" id="v1"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/4RQCv_8t_S4" title="Arrays &amp; Strings: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Is the input an array or string that you read by index?</span><span class="no"><b>If not</b> Linked nodes: <a href="#t7">Linked List</a></span></li>
@@ -66,7 +67,7 @@
     <b>return</b> write; <i>// length of the kept part</i>
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v1">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/remove-duplicates-from-sorted-array/" target="_blank" rel="noopener">26. Remove Duplicates from Sorted Array</a><span class="hint">Read index and write index</span><span class="lv easy">Easy</span></li>
           <li><a href="https://leetcode.com/problems/rotate-array/" target="_blank" rel="noopener">189. Rotate Array</a><span class="hint">Three reversals</span><span class="lv medium">Medium</span></li>
@@ -78,6 +79,7 @@
       <section class="topic" id="t2" aria-labelledby="h2">
         <h2 id="h2"><span>2</span>HashMap &amp; HashSet</h2>
         <p class="spot">Find whether any value <mark>appears twice</mark> in an <mark>unsorted</mark> array.</p>
+        <div class="video" id="v2"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/OgQHFa2cPOY" title="HashMap &amp; HashSet: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Are you looking something up: seen before, how many, or which group?</span><span class="no"><b>If not</b> You need the next greater or smaller value: <a href="#t9">Stack &amp; Monotonic Stack</a></span></li>
@@ -105,7 +107,7 @@
 <i>// Group: map.computeIfAbsent(key,</i>
 <i>//            k -&gt; new ArrayList&lt;&gt;()).add(x)</i></code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v2">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/two-sum/" target="_blank" rel="noopener">1. Two Sum</a><span class="hint">Have I seen the partner?</span><span class="lv easy">Easy</span></li>
           <li><a href="https://leetcode.com/problems/group-anagrams/" target="_blank" rel="noopener">49. Group Anagrams</a><span class="hint">Same letters give the same key</span><span class="lv medium">Medium</span></li>
@@ -117,6 +119,7 @@
       <section class="topic" id="t3" aria-labelledby="h3">
         <h2 id="h3"><span>3</span>Two Pointers</h2>
         <p class="spot">In a <mark>sorted</mark> array, find a <mark>pair</mark> that adds up to the target.</p>
+        <div class="video" id="v3"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/C7TlyIuLJDE" title="Two Pointers: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Is it an array or string?</span><span class="no"><b>If not</b> Linked list: <a href="#t8">Fast &amp; Slow Pointers</a></span></li>
@@ -143,7 +146,7 @@
     <b>return</b> <b>new</b> <b>int</b>[0];
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v3">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/" target="_blank" rel="noopener">167. Two Sum II - Input Array Is Sorted</a><span class="hint">Sorted, with O(1) space</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/container-with-most-water/" target="_blank" rel="noopener">11. Container With Most Water</a><span class="hint">Move the shorter wall</span><span class="lv medium">Medium</span></li>
@@ -155,6 +158,7 @@
       <section class="topic" id="t4" aria-labelledby="h4">
         <h2 id="h4"><span>4</span>Sliding Window</h2>
         <p class="spot">Find the <mark>longest substring</mark> with <mark>no repeated</mark> characters.</p>
+        <div class="video" id="v4"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/Zi5zfrGe0vQ" title="Sliding Window: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Is it an array or string?</span><span class="no"><b>If not</b> Tree or graph: <a href="#t14">BFS &amp; DFS</a></span></li>
@@ -185,7 +189,7 @@
 }
 <i>// For shortest, update the answer while shrinking</i></code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v4">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/longest-substring-without-repeating-characters/" target="_blank" rel="noopener">3. Longest Substring Without Repeating Characters</a><span class="hint">Shrink until it is unique again</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/longest-repeating-character-replacement/" target="_blank" rel="noopener">424. Longest Repeating Character Replacement</a><span class="hint">Length − highest count ≤ k</span><span class="lv medium">Medium</span></li>
@@ -197,6 +201,7 @@
       <section class="topic" id="t5" aria-labelledby="h5">
         <h2 id="h5"><span>5</span>Prefix Sum</h2>
         <p class="spot">Count the <mark>subarrays</mark> whose <mark>sum equals K</mark>. Values <mark>can be negative</mark>.</p>
+        <div class="video" id="v5"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/7IRMUaNheTU" title="Prefix Sum: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Is it about the sum or balance of contiguous parts?</span><span class="no"><b>If not</b> Maximum or minimum of each window: <a href="#t10">Queue &amp; Deque</a></span></li>
@@ -223,7 +228,7 @@
     <b>return</b> answer;
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v5">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/range-sum-query-immutable/" target="_blank" rel="noopener">303. Range Sum Query - Immutable</a><span class="hint">Many queries, no updates</span><span class="lv easy">Easy</span></li>
           <li><a href="https://leetcode.com/problems/subarray-sum-equals-k/" target="_blank" rel="noopener">560. Subarray Sum Equals K</a><span class="hint">Look for an earlier sum − k</span><span class="lv medium">Medium</span></li>
@@ -235,6 +240,7 @@
       <section class="topic" id="t6" aria-labelledby="h6">
         <h2 id="h6"><span>6</span>Binary Search</h2>
         <p class="spot">Find the <mark>minimum</mark> speed that <mark>still finishes</mark> within H hours.</p>
+        <div class="video" id="v6"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/Ac9qnBkziHM" title="Binary Search: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Is the input sorted, or is the answer a number inside a known range?</span><span class="no"><b>If not</b> Unsorted exact lookup: <a href="#t2">HashMap &amp; HashSet</a></span></li>
@@ -259,7 +265,7 @@
     <b>return</b> lo;
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v6">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/" target="_blank" rel="noopener">34. Find First and Last Position of Element in Sorted Array</a><span class="hint">Two boundary searches</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/" target="_blank" rel="noopener">33. Search in Rotated Sorted Array</a><span class="hint">One half is always sorted</span><span class="lv medium">Medium</span></li>
@@ -271,6 +277,7 @@
       <section class="topic" id="t7" aria-labelledby="h7">
         <h2 id="h7"><span>7</span>Linked List</h2>
         <p class="spot"><mark>Reverse</mark> the <mark>nodes</mark> without creating a new list.</p>
+        <div class="video" id="v7"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/7I_Ql_AoMH4" title="Linked List: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Is the input a linked list?</span><span class="no"><b>If not</b> Array or string: <a href="#t1">Arrays &amp; Strings</a></span></li>
@@ -297,7 +304,7 @@ ListNode reverse(ListNode head) {
 }
 <i>// Tip: a dummy node before head removes edge cases</i></code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v7">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/reverse-linked-list/" target="_blank" rel="noopener">206. Reverse Linked List</a><span class="hint">Save, flip, move</span><span class="lv easy">Easy</span></li>
           <li><a href="https://leetcode.com/problems/merge-two-sorted-lists/" target="_blank" rel="noopener">21. Merge Two Sorted Lists</a><span class="hint">Dummy node and a tail</span><span class="lv easy">Easy</span></li>
@@ -309,6 +316,7 @@ ListNode reverse(ListNode head) {
       <section class="topic" id="t8" aria-labelledby="h8">
         <h2 id="h8"><span>8</span>Fast &amp; Slow Pointers</h2>
         <p class="spot">Check whether a linked list has a <mark>cycle</mark>, using <mark>O(1) space</mark>.</p>
+        <div class="video" id="v8"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/EWCqWWrzIpk" title="Fast &amp; Slow Pointers: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Does each position lead to exactly one next position: a linked list, or values used as indexes?</span><span class="no"><b>If not</b> Several next positions: <a href="#t14">BFS &amp; DFS</a></span></li>
@@ -340,7 +348,7 @@ ListNode cycleStart(ListNode head) {
     <b>return</b> <b>null</b>;
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v8">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/linked-list-cycle/" target="_blank" rel="noopener">141. Linked List Cycle</a><span class="hint">They meet only if there is a cycle</span><span class="lv easy">Easy</span></li>
           <li><a href="https://leetcode.com/problems/middle-of-the-linked-list/" target="_blank" rel="noopener">876. Middle of the Linked List</a><span class="hint">Slow is halfway when fast ends</span><span class="lv easy">Easy</span></li>
@@ -352,6 +360,7 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t9" aria-labelledby="h9">
         <h2 id="h9"><span>9</span>Stack &amp; Monotonic Stack</h2>
         <p class="spot">For each day, find the <mark>next</mark> day that is <mark>warmer</mark>.</p>
+        <div class="video" id="v9"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/D5qSuFDyQvA" title="Stack &amp; Monotonic Stack: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Does each item wait for a later one, such as a closing bracket or a greater value?</span><span class="no"><b>If not</b> Nothing waits, so one scan is enough: <a href="#t1">Arrays &amp; Strings</a></span></li>
@@ -379,7 +388,7 @@ ListNode cycleStart(ListNode head) {
     <b>return</b> answer;
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v9">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/valid-parentheses/" target="_blank" rel="noopener">20. Valid Parentheses</a><span class="hint">The latest open bracket closes first</span><span class="lv easy">Easy</span></li>
           <li><a href="https://leetcode.com/problems/daily-temperatures/" target="_blank" rel="noopener">739. Daily Temperatures</a><span class="hint">Next greater element</span><span class="lv medium">Medium</span></li>
@@ -391,6 +400,7 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t10" aria-labelledby="h10">
         <h2 id="h10"><span>10</span>Queue &amp; Deque</h2>
         <p class="spot">Print the <mark>maximum</mark> of <mark>every window</mark> of size K.</p>
+        <div class="video" id="v10"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/tSlh4ijgHrc" title="Queue &amp; Deque: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Do items leave in arrival order, or when they get too old?</span><span class="no"><b>If not</b> The latest leaves first: <a href="#t9">Stack &amp; Monotonic Stack</a></span></li>
@@ -417,7 +427,7 @@ ListNode cycleStart(ListNode head) {
     <b>return</b> answer;
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v10">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/number-of-recent-calls/" target="_blank" rel="noopener">933. Number of Recent Calls</a><span class="hint">Expired calls leave from the front</span><span class="lv easy">Easy</span></li>
           <li><a href="https://leetcode.com/problems/sliding-window-maximum/" target="_blank" rel="noopener">239. Sliding Window Maximum</a><span class="hint">Keep values in decreasing order</span><span class="lv hard">Hard</span></li>
@@ -429,6 +439,7 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t11" aria-labelledby="h11">
         <h2 id="h11"><span>11</span>Heap &amp; Priority Queue</h2>
         <p class="spot">Return the <mark>K most frequent</mark> words.</p>
+        <div class="video" id="v11"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/YqD7rblDj6A" title="Heap &amp; Priority Queue: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Do you need only the smallest or largest item, or the top K?</span><span class="no"><b>If not</b> You need items in full order: <a href="#t24">Sorting</a></span></li>
@@ -452,7 +463,7 @@ ListNode cycleStart(ListNode head) {
     <b>return</b> heap.peek();
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v11">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/kth-largest-element-in-an-array/" target="_blank" rel="noopener">215. Kth Largest Element in an Array</a><span class="hint">Min-heap of size k</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/top-k-frequent-elements/" target="_blank" rel="noopener">347. Top K Frequent Elements</a><span class="hint">Count, then keep the best k</span><span class="lv medium">Medium</span></li>
@@ -464,6 +475,7 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t12" aria-labelledby="h12">
         <h2 id="h12"><span>12</span>Intervals</h2>
         <p class="spot">Given meeting <mark>start and end</mark> times, combine those that <mark>overlap</mark>.</p>
+        <div class="video" id="v12"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/jl0Bivi6F4A" title="Intervals: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Does each item have a start and an end?</span><span class="no"><b>If not</b> Single values: <a href="#t24">Sorting</a></span></li>
@@ -489,7 +501,7 @@ ListNode cycleStart(ListNode head) {
     <b>return</b> merged.toArray(<b>new</b> <b>int</b>[0][]);
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v12">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/merge-intervals/" target="_blank" rel="noopener">56. Merge Intervals</a><span class="hint">Sort by start</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/insert-interval/" target="_blank" rel="noopener">57. Insert Interval</a><span class="hint">Before, overlapping, after</span><span class="lv medium">Medium</span></li>
@@ -501,6 +513,7 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t13" aria-labelledby="h13">
         <h2 id="h13"><span>13</span>Trees &amp; BST</h2>
         <p class="spot">Find the <mark>longest path</mark> between any <mark>two nodes</mark> of a <mark>binary tree</mark>.</p>
+        <div class="video" id="v13"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/E69pKlPCVTU" title="Trees &amp; BST: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Is it a tree: one parent per node and no cycles?</span><span class="no"><b>If not</b> It can have cycles: <a href="#t15">Graphs</a></span></li>
@@ -524,7 +537,7 @@ ListNode cycleStart(ListNode head) {
     <b>return</b> 1 + Math.max(left, right);    <i>// what the parent needs</i>
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v13">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/diameter-of-binary-tree/" target="_blank" rel="noopener">543. Diameter of Binary Tree</a><span class="hint">Return height, update the best</span><span class="lv easy">Easy</span></li>
           <li><a href="https://leetcode.com/problems/validate-binary-search-tree/" target="_blank" rel="noopener">98. Validate Binary Search Tree</a><span class="hint">Pass down a low and high limit</span><span class="lv medium">Medium</span></li>
@@ -536,6 +549,7 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t14" aria-labelledby="h14">
         <h2 id="h14"><span>14</span>BFS &amp; DFS</h2>
         <p class="spot">Find the <mark>fewest moves</mark> to open the lock. <mark>Each move</mark> costs the same.</p>
+        <div class="video" id="v14"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/I3N4XdvLFps" title="BFS &amp; DFS: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Can you describe it as places and moves between them?</span><span class="no"><b>If not</b> No moves between states: go back to the array checks, <a href="#t1">Arrays &amp; Strings</a></span></li>
@@ -569,7 +583,7 @@ ListNode cycleStart(ListNode head) {
     <b>return</b> -1;
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v14">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/path-sum/" target="_blank" rel="noopener">112. Path Sum</a><span class="hint">DFS, carry the remaining sum</span><span class="lv easy">Easy</span></li>
           <li><a href="https://leetcode.com/problems/binary-tree-right-side-view/" target="_blank" rel="noopener">199. Binary Tree Right Side View</a><span class="hint">Last node of each BFS level</span><span class="lv medium">Medium</span></li>
@@ -581,6 +595,7 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t15" aria-labelledby="h15">
         <h2 id="h15"><span>15</span>Graphs</h2>
         <p class="spot">Find the <mark>cheapest</mark> route between two cities. Each road has a <mark>cost</mark>.</p>
+        <div class="video" id="v15"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/t0qtgmO4E7o" title="Graphs: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Can you name the nodes and the edges?</span><span class="no"><b>If not</b> Items are not linked to each other: <a href="#t2">HashMap &amp; HashSet</a></span></li>
@@ -617,7 +632,7 @@ ListNode cycleStart(ListNode head) {
     <b>return</b> dist;
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v15">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/clone-graph/" target="_blank" rel="noopener">133. Clone Graph</a><span class="hint">Map each old node to its copy</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/is-graph-bipartite/" target="_blank" rel="noopener">785. Is Graph Bipartite?</a><span class="hint">Colour neighbours differently</span><span class="lv medium">Medium</span></li>
@@ -629,6 +644,7 @@ ListNode cycleStart(ListNode head) {
       <section class="topic" id="t16" aria-labelledby="h16">
         <h2 id="h16"><span>16</span>Topological Sort</h2>
         <p class="spot">Order the courses so that each <mark>prerequisite</mark> comes <mark>before</mark> its course.</p>
+        <div class="video" id="v16"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/baRYTyPO8WQ" title="Topological Sort: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Do the edges have a direction, as in A before B?</span><span class="no"><b>If not</b> No direction: <a href="#t17">Union Find (DSU)</a></span></li>
@@ -663,7 +679,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
     <b>return</b> order.size() == graph.size() ? order : List.of();
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v16">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/course-schedule/" target="_blank" rel="noopener">207. Course Schedule</a><span class="hint">Is there a cycle?</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/course-schedule-ii/" target="_blank" rel="noopener">210. Course Schedule II</a><span class="hint">Return the order itself</span><span class="lv medium">Medium</span></li>
@@ -675,6 +691,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t17" aria-labelledby="h17">
         <h2 id="h17"><span>17</span>Union Find (DSU)</h2>
         <p class="spot">Cables are <mark>added one by one</mark>. Are these two computers <mark>connected</mark>?</p>
+        <div class="video" id="v17"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/9FQ5WDiPJ5U" title="Union Find (DSU): theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Do the edges have no direction?</span><span class="no"><b>If not</b> Direction matters: <a href="#t16">Topological Sort</a></span></li>
@@ -711,7 +728,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
     }
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v17">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/number-of-provinces/" target="_blank" rel="noopener">547. Number of Provinces</a><span class="hint">Count the groups left</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/redundant-connection/" target="_blank" rel="noopener">684. Redundant Connection</a><span class="hint">The first union that fails</span><span class="lv medium">Medium</span></li>
@@ -723,6 +740,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t18" aria-labelledby="h18">
         <h2 id="h18"><span>18</span>Backtracking</h2>
         <p class="spot">Return <mark>all possible</mark> combinations that add up to the target. <mark>n ≤ 20</mark>.</p>
+        <div class="video" id="v18"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/gnBZbZ0rc5Q" title="Backtracking: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Must you return every valid result, or build one valid arrangement?</span><span class="no"><b>If not</b> Only a count or the best value: <a href="#t21">Dynamic Programming</a></span></li>
@@ -747,7 +765,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
     }
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v18">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/subsets/" target="_blank" rel="noopener">78. Subsets</a><span class="hint">Take it or skip it</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/permutations/" target="_blank" rel="noopener">46. Permutations</a><span class="hint">Track what is used</span><span class="lv medium">Medium</span></li>
@@ -759,6 +777,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t19" aria-labelledby="h19">
         <h2 id="h19"><span>19</span>Recursion</h2>
         <p class="spot">Decode 3[a2[c]], where a block can <mark>contain another block</mark>.</p>
+        <div class="video" id="v19"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/FU1SyJrlfe0" title="Recursion: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Is the problem made of smaller copies of itself?</span><span class="no"><b>If not</b> A simple repeat: use a loop, <a href="#t1">Arrays &amp; Strings</a></span></li>
@@ -781,7 +800,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
     <b>return</b> n % 2 == 0 ? half * half : half * half * x;
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v19">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/powx-n/" target="_blank" rel="noopener">50. Pow(x, n)</a><span class="hint">Halve the power each time</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/k-th-symbol-in-grammar/" target="_blank" rel="noopener">779. K-th Symbol in Grammar</a><span class="hint">Ask the parent in the row above</span><span class="lv medium">Medium</span></li>
@@ -793,6 +812,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t20" aria-labelledby="h20">
         <h2 id="h20"><span>20</span>Greedy</h2>
         <p class="spot"><mark>Can you reach</mark> the last index? Each value is your <mark>maximum jump</mark>.</p>
+        <div class="video" id="v20"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/hOp4J_8xOx8" title="Greedy: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Does it ask for a minimum, a maximum, or whether it is possible?</span><span class="no"><b>If not</b> List every result: <a href="#t18">Backtracking</a></span></li>
@@ -817,7 +837,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
     <b>return</b> <b>true</b>;
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v20">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/jump-game/" target="_blank" rel="noopener">55. Jump Game</a><span class="hint">Track the farthest reach</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/jump-game-ii/" target="_blank" rel="noopener">45. Jump Game II</a><span class="hint">Count when the current range ends</span><span class="lv medium">Medium</span></li>
@@ -829,6 +849,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t21" aria-labelledby="h21">
         <h2 id="h21"><span>21</span>Dynamic Programming</h2>
         <p class="spot">Find the <mark>fewest coins</mark> for an amount. Coins can be <mark>reused</mark>.</p>
+        <div class="video" id="v21"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/Y2Pr1wXr22s" title="Dynamic Programming: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Does it ask for the number of ways, the best value, or whether it is possible?</span><span class="no"><b>If not</b> List every result: <a href="#t18">Backtracking</a></span></li>
@@ -856,7 +877,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
     <b>return</b> dp[amount] &gt; amount ? -1 : dp[amount];
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v21">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/climbing-stairs/" target="_blank" rel="noopener">70. Climbing Stairs</a><span class="hint">Ways from the last two steps</span><span class="lv easy">Easy</span></li>
           <li><a href="https://leetcode.com/problems/house-robber/" target="_blank" rel="noopener">198. House Robber</a><span class="hint">Take it or skip it</span><span class="lv medium">Medium</span></li>
@@ -870,6 +891,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t22" aria-labelledby="h22">
         <h2 id="h22"><span>22</span>Trie</h2>
         <p class="spot">For every search, list the words that <mark>start with</mark> the typed <mark>prefix</mark>.</p>
+        <div class="video" id="v22"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/Wg5xTFCSTRM" title="Trie: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Are there many words, or many searches?</span><span class="no"><b>If not</b> One short check: compare the strings directly</span></li>
@@ -907,7 +929,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
     }
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v22">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/implement-trie-prefix-tree/" target="_blank" rel="noopener">208. Implement Trie (Prefix Tree)</a><span class="hint">Build the template</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/design-add-and-search-words-data-structure/" target="_blank" rel="noopener">211. Design Add and Search Words Data Structure</a><span class="hint">A dot tries every child</span><span class="lv medium">Medium</span></li>
@@ -919,6 +941,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t23" aria-labelledby="h23">
         <h2 id="h23"><span>23</span>Bit Manipulation</h2>
         <p class="spot">Every number <mark>appears twice</mark> <mark>except one</mark>. Use <mark>O(1) space</mark>.</p>
+        <div class="video" id="v23"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/inZKVoFVmkI" title="Bit Manipulation: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Are the inputs integers, or a small set of on/off choices?</span><span class="no"><b>If not</b> Other data: <a href="#t2">HashMap &amp; HashSet</a></span></li>
@@ -942,7 +965,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
 <i>// Remove lowest bit:   x &amp; (x - 1)</i>
 <i>// Keep lowest bit:     x &amp; -x</i></code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v23">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/single-number/" target="_blank" rel="noopener">136. Single Number</a><span class="hint">XOR cancels pairs</span><span class="lv easy">Easy</span></li>
           <li><a href="https://leetcode.com/problems/number-of-1-bits/" target="_blank" rel="noopener">191. Number of 1 Bits</a><span class="hint">Remove the lowest bit repeatedly</span><span class="lv easy">Easy</span></li>
@@ -954,6 +977,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t24" aria-labelledby="h24">
         <h2 id="h24"><span>24</span>Sorting</h2>
         <p class="spot"><mark>Arrange</mark> the numbers so that together they form the <mark>largest</mark> value.</p>
+        <div class="video" id="v24"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/bDBaHiPHklg" title="Sorting: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Can you change the order without losing what is asked?</span><span class="no"><b>If not</b> You need original indexes: sort (value, index) pairs, or use <a href="#t2">HashMap &amp; HashSet</a></span></li>
@@ -975,7 +999,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
 }
 <i>// Avoid x - y in a comparator: it can overflow</i></code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v24">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/sort-colors/" target="_blank" rel="noopener">75. Sort Colors</a><span class="hint">Three regions, one pass</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/largest-number/" target="_blank" rel="noopener">179. Largest Number</a><span class="hint">Compare a + b with b + a</span><span class="lv medium">Medium</span></li>
@@ -987,6 +1011,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
       <section class="topic" id="t25" aria-labelledby="h25">
         <h2 id="h25"><span>25</span>Matrix &amp; Grid</h2>
         <p class="spot">Count the groups of land cells joined <mark>up, down, left or right</mark>.</p>
+        <div class="video" id="v25"><h3>Watch this first</h3><iframe src="https://www.youtube-nocookie.com/embed/tCmpnbwSNmo" title="Matrix &amp; Grid: theory and how to spot it" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
         <h3>Check in this order</h3>
         <ol class="steps">
           <li><span class="q">Is it a 2D grid where cells connect to their neighbours?</span><span class="no"><b>If not</b> Rows and columns are sorted: <a href="#t6">Binary Search</a></span></li>
@@ -1024,7 +1049,7 @@ List&lt;Integer&gt; topoOrder(List&lt;List&lt;Integer&gt;&gt; graph) {
     sink(grid, r, c - 1);
 }</code></pre>
         </div>
-        <h3>Practice</h3>
+        <h3>Practice</h3><p class="first">New to this pattern? <a href="#v25">Watch the video</a> before you try these.</p>
         <ul class="problems">
           <li><a href="https://leetcode.com/problems/number-of-islands/" target="_blank" rel="noopener">200. Number of Islands</a><span class="hint">One DFS per island</span><span class="lv medium">Medium</span></li>
           <li><a href="https://leetcode.com/problems/rotting-oranges/" target="_blank" rel="noopener">994. Rotting Oranges</a><span class="hint">BFS from every rotten orange</span><span class="lv medium">Medium</span></li>

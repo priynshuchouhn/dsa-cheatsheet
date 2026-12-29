@@ -101,6 +101,12 @@ td a { font-weight: 600; }
 .topic h2 { display: flex; gap: .85rem; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.15; letter-spacing: -.015em; }
 .topic h2 span { color: var(--blue); font-variant-numeric: tabular-nums; }
 .spot { margin-top: 1rem; max-width: 56ch; font-size: 1.2rem; line-height: 1.65; }
+/* Topic video */
+.video { max-width: 46rem; scroll-margin-top: 1.5rem; }
+.video h3 span { margin-left: .4rem; font-weight: 400; color: var(--soft); font-variant-numeric: tabular-nums; }
+.video video, .video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; margin-top: .6rem; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.first { margin-top: .2rem; color: var(--soft); }
+
 /* Ordered checks for one topic */
 .steps { margin-top: .4rem; border-top: 1px solid var(--line); }
 .steps li { counter-increment: n; display: grid; grid-template-columns: 1.5rem minmax(0, 6fr) minmax(0, 5fr); gap: .25rem 1.25rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
@@ -181,7 +187,7 @@ footer { display: flex; justify-content: space-between; gap: 1rem; margin-top: 5
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body { font-size: 9.5pt; line-height: 1.4; }
   .layout { display: block; }
-  .side, .menu, .skip, footer p:last-child { display: none; }
+  .side, .menu, .skip, .video, .first, footer p:last-child { display: none; }
   footer { margin-top: 1rem; padding-top: .4rem; }
   main { max-width: none; padding: 0; }
   h1 { font-size: 28pt; }
